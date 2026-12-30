@@ -1,10 +1,10 @@
-# Data structures and algorithms in Python
+# DSA by Python
 
-Seven standalone lessons cover complexity, collections, trees, graphs, sorting and search. Start with [the introduction](01_Introduction.py) or jump to [graph traversal](06_Graphs_and_Traversal.py).
+Python-first data structures and algorithms practice repository covering the core concepts used in technical interviews and computer science fundamentals.
 
-## Practice with a graph
+## Overview
 
-Run `python 06_Graphs_and_Traversal.py`. Draw the graph, predict the order of visits, then change the order of two neighbors. Which parts of the traversal change? Which nodes remain reachable?
+This repository contains standalone Python lessons and implementations for common data structures, traversal patterns, sorting/searching techniques, and complexity analysis. The code is organized as readable learning modules rather than a framework-heavy application.
 
 ## Features
 
